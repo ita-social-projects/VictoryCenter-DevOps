@@ -2,11 +2,11 @@
 # HTTP → HTTPS + ACME (Let’s Encrypt)
 # -------------------------------
 
-# Redirect for victorycenter.online
+# Redirect for victorycenter.top
 server {
     listen 80;
     listen [::]:80;
-    server_name victorycenter.online;
+    server_name victorycenter.top;
     server_tokens off;
 
     location /.well-known/acme-challenge/ {
@@ -14,15 +14,15 @@ server {
     }
 
     location / {
-        return 301 https://victorycenter.online$request_uri;
+        return 301 https://victorycenter.top$request_uri;
     }
 }
 
-# Redirect for backend.victorycenter.online
+# Redirect for backend.victorycenter.top
 server {
     listen 80;
     listen [::]:80;
-    server_name backend.victorycenter.online;
+    server_name backend.victorycenter.top;
     server_tokens off;
 
     location /.well-known/acme-challenge/ {
@@ -30,7 +30,7 @@ server {
     }
 
     location / {
-        return 301 https://backend.victorycenter.online$request_uri;
+        return 301 https://backend.victorycenter.top$request_uri;
     }
 }
 
@@ -51,12 +51,12 @@ server {
 }
 
 # -------------------------------
-# HTTPS: Frontend (SPA) - victorycenter.online
+# HTTPS: Frontend (SPA) - victorycenter.top
 # -------------------------------
 server {
     listen 443 ssl http2;
     listen [::]:443 ssl http2;
-    server_name victorycenter.online;
+    server_name victorycenter.top;
     server_tokens off;
 
     ssl_certificate         /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
@@ -79,12 +79,12 @@ server {
 }
 
 # -------------------------------
-# HTTPS: Backend + Swagger - backend.victorycenter.online
+# HTTPS: Backend + Swagger - backend.victorycenter.top
 # -------------------------------
 server {
     listen 443 ssl http2;
     listen [::]:443 ssl http2;
-    server_name backend.victorycenter.online;
+    server_name backend.victorycenter.top;
     server_tokens off;
 
     ssl_certificate         /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
