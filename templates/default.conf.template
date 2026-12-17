@@ -59,9 +59,9 @@ server {
     server_name victorycenter.top;
     server_tokens off;
 
-    ssl_certificate         /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
-    ssl_certificate_key     /etc/letsencrypt/live/victorycenter.online/privkey.pem;
-    ssl_trusted_certificate /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
+    ssl_certificate         /etc/letsencrypt/live/victorycenter.top/fullchain.pem;
+    ssl_certificate_key     /etc/letsencrypt/live/victorycenter.top/privkey.pem;
+    ssl_trusted_certificate /etc/letsencrypt/live/victorycenter.top/fullchain.pem;
 
     client_max_body_size 50M;
 
@@ -87,9 +87,9 @@ server {
     server_name backend.victorycenter.top;
     server_tokens off;
 
-    ssl_certificate         /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
-    ssl_certificate_key     /etc/letsencrypt/live/victorycenter.online/privkey.pem;
-    ssl_trusted_certificate /etc/letsencrypt/live/victorycenter.online/fullchain.pem;
+    ssl_certificate         /etc/letsencrypt/live/victorycenter.top/fullchain.pem;
+    ssl_certificate_key     /etc/letsencrypt/live/victorycenter.top/privkey.pem;
+    ssl_trusted_certificate /etc/letsencrypt/live/victorycenter.top/fullchain.pem;
 
     client_max_body_size 50M;
 
